@@ -4,6 +4,8 @@ FoodBridge is an open-source web platform connecting food donors with verified n
 
 The entire interface is localized in four languages: English, Telugu, Tamil, and Hindi.
 
+**Live app:** [FoodBridgeAI](https://foodbridgeai-app.vercel.app/donor)
+
 ---
 
 ## 1. Scope
