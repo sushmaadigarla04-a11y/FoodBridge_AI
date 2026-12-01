@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="96" fill="#2d6a4f" />
+  <!-- Plate / Food container -->
+  <circle cx="256" cy="230" r="130" fill="none" stroke="#faf8f5" stroke-width="24" />
+  <circle cx="256" cy="230" r="80" fill="none" stroke="#faf8f5" stroke-width="16" stroke-dasharray="16 12" />
+  <!-- Route line / Bridge -->
+  <path d="M 120 400 L 220 330 L 300 370 L 400 310" fill="none" stroke="#f6b96d" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- Waypoint dots -->
+  <circle cx="120" cy="400" r="16" fill="#f6b96d" />
+  <circle cx="220" cy="330" r="14" fill="#faf8f5" />
+  <circle cx="300" cy="370" r="14" fill="#faf8f5" />
+  <circle cx="400" cy="310" r="18" fill="#f6b96d" />
+</svg>
